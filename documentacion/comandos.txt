@@ -1,0 +1,12 @@
+--crear modelos
+php artisan make:model Departamento -m
+php artisan make:model Cargo -m
+php artisan make:model User -m
+--crear controladores
+php artisan make:controller DepartamentoController --resource
+php artisan make:controller CargoController --resource
+php artisan make:controller UserController --resource
+--crear seeders
+php artisan make:seeder DepartamentoSeeder
+php artisan make:seeder CargoSeeder
+php artisan make:seeder UserSeeder
